@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petrisor David - Legenda Fotbalului Românesc</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #004d99;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        section {
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #004d99;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Petrisor David</h1>
+        <h3>Legenda fotbalului românesc</h3>
+    </header>
+
+    <main>
+        <img src="https://via.placeholder.com/800x400?text=Petrisor+David" alt="Petrisor David în acțiune">
+
+        <section>
+            <h2>Cariera sa impresionantă</h2>
+            <p>Petrisor David este considerat una dintre cele mai mari legende ale fotbalului românesc. A jucat la cel mai înalt nivel, cucerind inimile suporterilor prin talentul său extraordinar, viziunea de joc și devotamentul față de echipă.</p>
+            <p>De-a lungul carierei sale, a marcat goluri spectaculoase, a oferit pase decisive și a fost mereu un lider pe teren.</p>
+        </section>
+
+        <section>
+            <h2>Comparat cu Lionel Messi</h2>
+            <p>Mulți experți și fani îl compară pe Petrisor David cu Lionel Messi datorită abilităților tehnice impresionante, controlului excelent al mingii și viziunii excepționale asupra jocului.</p>
+            <p>Ca și Messi, Petrisor David a demonstrat că mărimea nu contează în fața unui talent autentic și a unei dorințe neîncetate de a învinge.</p>
+        </section>
+
+        <section>
+            <h2>Un model pentru generațiile viitoare</h2>
+            <p>Petrisor David nu este doar un fotbalist de excepție, ci și un model pentru tinerii care visează la o carieră în fotbal. Prin muncă, modestie și pasiune, a scris o pagină de aur în istoria sportului românesc.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Site dedicat lui Petrisor David. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>
